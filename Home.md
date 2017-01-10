@@ -28,7 +28,7 @@ O sistema...
 
 3. Outros requisitos do produto
 -------------------------------
-* Usar o [**Travis CI**](https://travis-ci.org) como servidor de integração e entrega contínua, com o script ativado diariamente via *cron job* [imagem](http://imgh.us/travis-ci_cron_jobs.png)
+* Usar o [**Travis CI**](https://travis-ci.org) como servidor de integração e entrega contínua, com o script ativado diariamente via *cron job* [(imagem)](http://imgh.us/travis-ci_cron_jobs.png)
 
 ou...
 
